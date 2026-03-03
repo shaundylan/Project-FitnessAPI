@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1772186624521",
+    "firstName": "Ali Handerson",
+    "lastName": "Ntani",
+    "email": "dpexeinstein11@gmail.com",
+    "password": "$2a$10$frDPpiwUow15K1MoaN0SuOP5V4yBfhY/R.4.fcOiYcvIVVCcUZQpW",
+    "createdAt": "2026-02-27T10:03:44.521Z"
+  },
+  {
+    "id": "1772188269741",
+    "firstName": "Alex",
+    "lastName": "Morgan",
+    "email": "dylanshaun94@gmail.com",
+    "password": "$2a$10$fum8yRtGxg6Drq0w4NbPXuIZFV1CXePyoZ5T77Sie1coQN4UYeh9W",
+    "createdAt": "2026-02-27T10:31:09.741Z"
+  },
+  {
+    "id": "1772538348036",
+    "firstName": "Deam",
+    "lastName": "Coix",
+    "email": "alihanderson82@outlook.com",
+    "password": "$2a$10$cwtuvjOUvZG1hW3x7/mbmuTQ6pYERyVkwoiKqroUwTb8zX.gKSh02",
+    "createdAt": "2026-03-03T11:45:48.036Z"
+  }
+]
